@@ -4,6 +4,15 @@ Authenticate, configure a master–follower relationship, inspect its state, pau
 
 **[Documentation](https://metarpc.github.io/PyCopier/) · [Quickstart](https://metarpc.github.io/PyCopier/quickstart/) · [Authentication](https://metarpc.github.io/PyCopier/authentication/) · [API reference](https://metarpc.github.io/PyCopier/reference/)**
 
+**Check access before copying.** [List your copiers with Python](https://mrpc.pro/sdks/python?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=pycopier_en#copier) using a server-side API key. An empty list can be valid. This example does not start copying or submit orders.
+
+<details>
+<summary>Read-only guide in 16 languages</summary>
+
+[English](https://mrpc.pro/sdks/python?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=pycopier_en#copier) · [Русский](https://mrpc.pro/sdks/python?lang=ru&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=pycopier_ru#copier) · [中文](https://mrpc.pro/sdks/python?lang=zh&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=pycopier_zh#copier) · [日本語](https://mrpc.pro/sdks/python?lang=ja&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=pycopier_ja#copier) · [한국어](https://mrpc.pro/sdks/python?lang=ko&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=pycopier_ko#copier) · [Español](https://mrpc.pro/sdks/python?lang=es&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=pycopier_es#copier) · [हिन्दी](https://mrpc.pro/sdks/python?lang=hi&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=pycopier_hi#copier) · [Français](https://mrpc.pro/sdks/python?lang=fr&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=pycopier_fr#copier) · [العربية](https://mrpc.pro/sdks/python?lang=ar&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=pycopier_ar#copier) · [Português](https://mrpc.pro/sdks/python?lang=pt&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=pycopier_pt#copier) · [ไทย](https://mrpc.pro/sdks/python?lang=th&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=pycopier_th#copier) · [বাংলা](https://mrpc.pro/sdks/python?lang=bn&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=pycopier_bn#copier) · [اردو](https://mrpc.pro/sdks/python?lang=ur&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=pycopier_ur#copier) · [Tiếng Việt](https://mrpc.pro/sdks/python?lang=vi&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=pycopier_vi#copier) · [Türkçe](https://mrpc.pro/sdks/python?lang=tr&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=pycopier_tr#copier) · [Bahasa Indonesia](https://mrpc.pro/sdks/python?lang=id&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=pycopier_id#copier)
+
+</details>
+
 ## Install from source
 
 Requires Python 3.10+.
