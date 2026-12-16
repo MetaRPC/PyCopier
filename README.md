@@ -52,6 +52,8 @@ These tools do not place trades or connect your accounts. MetaRPC provides devel
 
 ## Demo workflow and troubleshooting
 
+**Why is a paused copier showing pending orders as enabled?** A dashboard should show the current pause state separately from the rule for pending orders. In the [offline Node-RED flow in 16 languages](https://github.com/MetaRPC/MetaRPC/tree/main/node-red), press **Trade Copier · GetCopier** in the English flow. The sample reports both `paused: true` and `copyPendingOrders: true`. It never contacts a broker.
+
 ### Check sizing offline first
 
 ```bash
